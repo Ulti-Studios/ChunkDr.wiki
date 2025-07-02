@@ -2,8 +2,8 @@
 1. Add plugins ChunkDr and Multiverse-Core (if you don't already have them).
 1. Reboot your server (**DO NOT USE /RELOAD OR PLUGMAN AS OTHER PLUGINS MAY MALFUNCTION AND DATA MAY BE LOST. ALWAYS REBOOT YOUR SERVER WHEN ADDING NEW PLUGINS!**)
 1. Do one of the following to set up the **template** world:
-   - **Use a NEW world**: Use /mvcreate <worldname> <env> (additional parameters if needed) to create the template world.
-   - **Use an EXISTING world NOT on your server**: Upload the world folder on your server and use /mvimport <worldname> <env> (additional parameters if needed).
+   - **Use a NEW world**: Use /mv create <worldname> <env> (additional parameters if needed) to create the template world.
+   - **Use an EXISTING world NOT on your server**: Upload the world folder on your server and use /mv import <worldname> <env> (additional parameters if needed).
    - **Use a world ALREADY on your server that's imported in Multiverse**: Skip down to step 4.
 1. Do one of the following to set up the **main** world:
    - **Use the NEW world you made or EXISTING world you UPLOADED in step 3**:
@@ -12,7 +12,7 @@
      1. Delete uid.dat file and make a new file with the same name and file extension.
      1. Change ChunkDr config to represent the correct worlds.
      1. Start server.
-     1. Use /mvimport <worldname> <env> (additional parameters if needed) (Ignore the EOFException warning).
+     1. Use /mv import <worldname> <env> (additional parameters if needed) (Ignore the EOFException warning).
      1. Reboot your server one last time to enable the plugin.
    - **Use a world ALREADY on your server that's imported in Multiverse (cannot be the server's default world set in server.properties)**:
      1. Change ChunkDr config to represent the correct worlds.
